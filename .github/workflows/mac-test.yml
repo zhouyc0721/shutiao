@@ -1,0 +1,28 @@
+# Temporary: starts the public version on a real Mac and takes pictures. Is deleted after the test.
+name: mac-test
+on:
+  workflow_dispatch:
+    inputs:
+      parts: { description: 'which jobs', default: 'real pages alive vanish' }
+permissions:
+  contents: write   # drafts can only be read with this
+jobs:
+  mac:
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [real, pages, alive, vanish]
+    runs-on: macos-15
+    timeout-minutes: 40
+    steps:
+      - name: fetch
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: |
+          gh release download mac-test --repo "$GITHUB_REPOSITORY" --pattern '*.zip'
+          ls -la; ditto -x -k tests.zip .
+      - name: run
+        if: contains(inputs.parts, matrix.part)
+        run: bash tests/mac/run.sh ${{ matrix.part }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: '${{ matrix.part }}', path: out, retention-days: 1, if-no-files-found: ignore }
