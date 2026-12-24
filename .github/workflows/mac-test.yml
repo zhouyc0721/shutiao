@@ -3,7 +3,7 @@ name: mac-test
 on:
   workflow_dispatch:
     inputs:
-      parts: { description: 'which jobs', default: 'real pages alive vanish' }
+      jobs: { description: 'json list of part and os', default: '[{"part":"real","os":"macos-26"},{"part":"real","os":"macos-15"},{"part":"real","os":"macos-14"},{"part":"alive","os":"macos-14"},{"part":"vanish","os":"macos-26"},{"part":"pages","os":"macos-15"}]' }
 permissions:
   contents: write   # drafts can only be read with this
 jobs:
@@ -11,8 +11,8 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        part: [real, pages, alive, vanish]
-    runs-on: macos-15
+        include: ${{ fromJSON(inputs.jobs) }}
+    runs-on: ${{ matrix.os }}
     timeout-minutes: 40
     steps:
       - name: fetch
@@ -21,8 +21,7 @@ jobs:
           gh release download mac-test --repo "$GITHUB_REPOSITORY" --pattern '*.zip'
           ls -la; ditto -x -k tests.zip .
       - name: run
-        if: contains(inputs.parts, matrix.part)
         run: bash tests/mac/run.sh ${{ matrix.part }}
       - uses: actions/upload-artifact@v4
         if: always()
-        with: { name: '${{ matrix.part }}', path: out, retention-days: 1, if-no-files-found: ignore }
+        with: { name: '${{ matrix.part }}-${{ matrix.os }}', path: out, retention-days: 1, if-no-files-found: ignore }
