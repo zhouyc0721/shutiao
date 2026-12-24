@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>下载薯条桌宠 · Shutiao</title>
+<meta name="description" content="你打字，它跟着打。你动鼠标，它看着你。住在电脑桌面上的小狗，免费下载，支持 Mac 和 Windows。">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:title" content="薯条桌宠 · Shutiao">
+<meta property="og:description" content="你打字，它跟着打。免费下载，支持 Mac 和 Windows。">
+<meta property="og:image" content="https://zhouyc0721.github.io/shutiao/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icon-64.png" sizes="64x64">
+<link rel="apple-touch-icon" href="img/icon-180.png">
+<link rel="stylesheet" href="site.css?v=1798114169">
+</head>
+<body>
+<a class="skip" href="#get">跳到下载</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="mark" href="#top" aria-label="Shutiao 首页">Shutiao</a>
+    <nav aria-label="页面">
+      <a href="#looks">形象</a>
+      <a href="#features">功能</a>
+      <a href="#games">小游戏</a>
+      <a href="#iphone">iPhone</a>
+      <a href="#install">安装</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+    <a class="btn small" href="#get">下载</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero wrap">
+    <div class="laptop" id="laptop">
+      <div class="screen">
+        <img class="paper" src="img/wall.webp" alt="" width="1200" height="750">
+        <div class="menubar" aria-hidden="true"><b>薯条桌宠</b><span>编辑</span><span>窗口</span><i></i><span class="clock" id="clock">9:41</span></div>
+        <div class="appwin" aria-hidden="true"><div class="lights"><i></i><i></i><i></i></div><img src="img/home.webp" alt="" width="1100" height="760"></div>
+        <canvas class="pet" id="pet1" role="img" aria-label="薯条坐在键盘后面，跟着你打字"></canvas>
+      </div>
+      <div class="base" aria-hidden="true"></div>
+      <p class="try" id="try"><span class="cap">A</span><span id="tryText">敲几下键盘，它会跟着打</span></p>
+    </div>
+
+    <div class="get" id="get">
+      <img class="appicon" src="img/icon-180.png" alt="" width="84" height="84">
+      <h1 class="mark big">Shutiao</h1>
+      <p class="lead">你打字，它跟着打。<br>你动鼠标，它看着你。</p>
+      <div id="main"></div>
+      <p class="fine">免费。没有广告，不用注册，不联网。</p>
+      <div class="alt" id="alt"></div>
+    </div>
+  </section>
+
+  <section class="band" id="looks">
+    <div class="wrap two">
+      <div class="stage"><canvas id="pet2" role="img" aria-label="你选的形象，点它的头可以摸摸它"></canvas></div>
+      <div>
+        <h2>35 个形象，<br>总有一个是今天的心情。</h2>
+        <p class="sub">选一个，然后敲键盘，或者点它面前的键盘。摸摸头也可以。</p>
+        <div class="tabs" role="tablist" aria-label="选谁" id="who"></div>
+        <div class="faces" id="faces"></div>
+        <p class="now" id="now" aria-live="polite"></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap facts" id="features" aria-label="三件事">
+    <div><b>5 毫秒</b><span>从按下键，到它的爪子落下。<sup>1</sup></span></div>
+    <div><b>不到 2%</b><span>一直在打字时，占用的处理器。<sup>1</sup></span></div>
+    <div><b>0 个字</b><span>它只数次数，从不保存你打了什么。</span></div>
+  </section>
+
+  <section class="wrap feature">
+    <div class="txt"><h2>它有自己的主页。</h2><p>每天都有新动态和快拍：今天去了哪里，和谁在一起，又偷吃了什么。你可以点赞、收藏、留言，它会回你。</p></div>
+    <figure class="shot"><img loading="lazy" src="img/home.webp" alt="软件主页：两只小狗在圣诞树下的动态" width="1100" height="760"></figure>
+  </section>
+
+  <section class="clips" aria-label="短片">
+    <div class="wrap"><h2>短片，循环播放。</h2><p class="sub">下雨、赶海、露营，都是它们演的。</p></div>
+    <div class="rail" id="rail" tabindex="0" aria-label="短片列表，可以左右滑动"></div>
+  </section>
+
+  <section class="wrap arcade" id="games">
+    <h2 class="center">五个小游戏，<br>都是它们主演。</h2>
+    <p class="sub center">休息五分钟，和它们玩一局。最高分会替你记着。</p>
+    <div class="play">
+      <figure><img loading="lazy" src="img/cover-merge.webp" alt="薯条和小不点在装满彩球的玻璃箱旁边" width="960" height="693"><figcaption><b>合成薯条</b>两张一样的脸碰到一起，就变大一号。</figcaption></figure>
+      <figure><img loading="lazy" src="img/cover-race.webp" alt="薯条和小不点在跑道上赛跑" width="960" height="693"><figcaption><b>打字赛跑</b>你敲得越快，它跑得越快。</figcaption></figure>
+      <figure><img loading="lazy" src="img/cover-run.webp" alt="小不点跳过路障" width="960" height="693"><figcaption><b>公园快跑</b>跳过路障，多捡骨头。</figcaption></figure>
+      <figure><img loading="lazy" src="img/cover-catch.webp" alt="薯条张嘴接零食" width="960" height="693"><figcaption><b>接零食</b>小心辣椒和肥皂。</figcaption></figure>
+      <figure><img loading="lazy" src="img/cover-pairs.webp" alt="薯条和小不点各拿一张牌" width="960" height="693"><figcaption><b>翻牌找朋友</b>找出同一种画风的两只。</figcaption></figure>
+    </div>
+  </section>
+  <section class="wrap feature flip">
+    <div class="txt"><h2>想聊就聊两句。</h2><p>问它今天敲了多少下键盘，让它陪你专注 25 分钟，或者只是说声晚安。聊天只留在你的电脑上。</p></div>
+    <figure class="shot"><img loading="lazy" src="img/messages.webp" alt="和薯条的私信" width="1100" height="760"></figure>
+  </section>
+
+  <section class="wrap feature">
+    <div class="txt"><h2>给它拍张照。</h2><p>20 个场景，24 张贴纸，还有文字和滤镜。拍好可以发到主页，也可以存成图片发给朋友。</p></div>
+    <figure class="shot"><img loading="lazy" src="img/create.webp" alt="拍照页面：背景、贴纸、文字和滤镜" width="1160" height="760"></figure>
+  </section>
+
+  <section class="wrap duo">
+    <figure><img loading="lazy" src="img/focus.webp" alt="专注计时" width="1100" height="760"><figcaption><b>一起专注</b>它安静地陪你，时间到了再叫你。</figcaption></figure>
+    <figure><img loading="lazy" src="img/insights.webp" alt="打字统计" width="1100" height="760"><figcaption><b>看看这一周</b>哪天敲得最多，几点最忙，一眼就知道。</figcaption></figure>
+  </section>
+
+  <section class="iphone" id="iphone">
+    <div class="wrap two">
+      <div class="phone" aria-hidden="true">
+        <div class="glass">
+          <img loading="lazy" src="img/phone.webp" alt="" width="780" height="1688">
+          <div class="soon"><img src="img/icon-180.png" alt="" width="76" height="76"><b>即将推出</b></div>
+        </div>
+      </div>
+      <div>
+        <p class="tag">iPhone 版</p>
+        <h2>口袋里的薯条，<br>即将推出。</h2>
+        <p class="sub">我们正在制作 iPhone 版。现在，先在电脑上和它见面吧。</p>
+        <p class="badge" aria-disabled="true"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6.500" y="2.500" width="11" height="19" rx="2.600"/><path d="M10.500 5h3"/></svg><span><small>敬请期待</small>iPhone 版</span></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap" id="install">
+    <h2 class="center">三步装好。</h2>
+    <div class="tabs mid" role="tablist" aria-label="选你的电脑" id="osTabs">
+      <button role="tab" aria-selected="true" data-os="mac">Mac</button><button role="tab" aria-selected="false" data-os="win">Windows</button>
+    </div>
+    <ol class="steps" data-for="mac">
+      <li><div class="pic p1"><img src="img/icon-180.png" alt="" width="64" height="64"><svg viewBox="0 0 40 20" aria-hidden="true"><path d="M2 10h32M27 3l8 7-8 7"/></svg><span class="folder">应用程序</span></div><h3>放进「应用程序」</h3><p>打开下载好的压缩包，把 Shutiao 拖进「应用程序」文件夹。它也可能显示为「薯条桌宠」，是同一个。</p></li>
+      <li><div class="pic p2"><span class="dlg"><b>隐私与安全性</b><i>已阻止打开 Shutiao</i><u>仍要打开</u></span></div><h3>第一次，点「仍要打开」</h3><p>双击打开，Mac 会先拦住它，点「完成」。再去「系统设置 › 隐私与安全性」，往下翻，点「仍要打开」。只有第一次需要。</p></li>
+      <li><div class="pic p3"><span class="dlg"><b>输入监控</b><i>Shutiao</i><em></em></span></div><h3>让它看到按键</h3><p>按提示打开「输入监控」，再重新打开软件。这样它才知道你什么时候在敲键盘。</p></li>
+    </ol>
+    <ol class="steps" data-for="win" hidden>
+      <li><div class="pic p1"><img src="img/icon-180.png" alt="" width="64" height="64"><span class="folder">Shutiao-Setup</span></div><h3>打开安装包</h3><p>双击下载好的 Shutiao-Setup.exe。</p></li>
+      <li><div class="pic p2"><span class="dlg blue"><b>Windows 已保护你的电脑</b><i>更多信息</i><u>仍要运行</u></span></div><h3>点「仍要运行」</h3><p>如果看到蓝色提示，先点「更多信息」，再点「仍要运行」。</p></li>
+      <li><div class="pic p3"><img src="img/hello.webp" alt="" width="120" height="110"></div><h3>点「安装」</h3><p>不需要管理员权限。装好以后，它就坐在屏幕右下角。</p></li>
+    </ol>
+    <p class="center"><a class="btn" href="#get">去下载</a></p>
+  </section>
+
+  <section class="wrap faq" id="faq">
+    <h2 class="center">常见问题</h2>
+    <details><summary>它会记下我打的字吗？</summary><p>不会。它只数今天敲了多少下，从不保存你按了哪个键。输入密码时，系统会挡住按键，它什么也看不到。你还可以打开「隐私模式」，连屏幕上的小键帽都不显示字母。</p></details>
+    <details><summary>为什么 Mac 说无法验证它？</summary><p>因为这个软件还没有经过 Apple 的公证。第一次打开时，请在「系统设置 › 隐私与安全性」里点「仍要打开」。请只从这个网页下载。</p></details>
+    <details><summary>我的 Mac 该下载哪一个？</summary><p>点左上角的苹果菜单，选「关于本机」。芯片写着 M1、M2、M3 这类，选 Apple 芯片版；写着 Intel，选 Intel 版。系统需要 macOS 13 或更高。</p></details>
+    <details><summary>会让电脑变慢吗？</summary><p>不动的时候它几乎不工作。一直打字时，处理器占用不到 2%，内存大约 460 MB。<sup>1</sup></p></details>
+    <details><summary>怎么卸载？</summary><p>Mac：先退出，再把 Shutiao 从「应用程序」拖进废纸篓。Windows：在「设置 › 应用」里找到「薯条桌宠」，点卸载。</p></details>
+    <details><summary>iPhone 版什么时候有？</summary><p>正在制作中，日期还没定。做好以后，会放在这个网页上。</p></details>
+  </section>
+
+  <section class="last">
+    <div class="wrap"><img src="img/both.webp" alt="薯条和小不点在笑" width="560" height="400" loading="lazy"><h2>它们已经坐好了。</h2><div id="main2"></div></div>
+  </section>
+</main>
+
+<footer>
+  <nav aria-label="更多"><a href="#looks">形象</a><a href="#features">功能</a><a href="#games">小游戏</a><a href="#iphone">iPhone</a><a href="#install">安装</a><a href="#faq">常见问题</a><a href="#get">下载</a></nav>
+  <p><sup>1</sup> 在一台 Windows 笔记本上测得的中位数。不同电脑会有差别，Mac 上还没有测。</p>
+  <p>灵感来自开源项目 <a href="https://github.com/Chingyim/Clack-Clack" rel="noopener">Clack-Clack</a>。这个软件是重新写的。</p>
+  <p>© 2026 Shutiao · 送给薯条和小不点的家人</p>
+</footer>
+<div class="toast" id="toast" role="status"></div>
+<script>window.SITE = {"files": {"mac": {"url": "https://github.com/zhouyc0721/shutiao/releases/latest/download/Shutiao-mac-Apple-Silicon.zip", "size": 184366028}, "macIntel": {"url": "https://github.com/zhouyc0721/shutiao/releases/latest/download/Shutiao-mac-Intel.zip", "size": 190543340}, "win": {"url": "https://github.com/zhouyc0721/shutiao/releases/latest/download/Shutiao-Setup.exe", "size": 166607002}}, "looks": [{"id": "shutiao-pixar", "pet": "shutiao", "style": "立体动画", "about": "软软的三维毛发，会说话的大眼睛。", "face": "looks/art/shutiao-pixar/face.webp"}, {"id": "shutiao-cartoon", "pet": "shutiao", "style": "圆润卡通", "about": "贴纸一样圆，最清爽的一套。", "face": "looks/art/shutiao-cartoon/face.webp"}, {"id": "shutiao-ghibli", "pet": "shutiao", "style": "手绘田园", "about": "柔软的线，草地一样的颜色。", "face": "looks/art/shutiao-ghibli/face.webp"}, {"id": "shutiao-shinkai", "pet": "shutiao", "style": "蓝天光影", "about": "夕阳从侧面照过来，每根毛都在发光。", "face": "looks/art/shutiao-shinkai/face.webp"}, {"id": "shutiao-photo", "pet": "shutiao", "style": "写真", "about": "最像它本人的一张。", "face": "looks/art/shutiao-photo/face.webp"}, {"id": "shutiao-ink", "pet": "shutiao", "style": "水墨", "about": "毛笔几笔，墨点几滴。", "face": "looks/art/shutiao-ink/face.webp"}, {"id": "shutiao-disney", "pet": "shutiao", "style": "童话", "about": "走到哪里都像在唱歌。", "face": "looks/art/shutiao-disney/face.webp"}, {"id": "shutiao-kyoani", "pet": "shutiao", "style": "清新校园", "about": "宝石一样的眼睛，柔到会化开的光。", "face": "looks/art/shutiao-kyoani/face.webp"}, {"id": "shutiao-retro", "pet": "shutiao", "style": "复古动画", "about": "粗墨线，旧胶片颗粒。", "face": "looks/art/shutiao-retro/face.webp"}, {"id": "shutiao-slayer", "pet": "shutiao", "style": "热血剑士", "about": "毛笔一样的黑线，穿着羽织出战。", "face": "looks/art/shutiao-slayer/face.webp"}, {"id": "shutiao-voxel", "pet": "shutiao", "style": "方块", "about": "一块一块搭出来的小狗。", "face": "looks/art/shutiao-voxel/face.webp"}, {"id": "shutiao-arcane", "pet": "shutiao", "style": "油画", "about": "看得见笔触的三维油画。", "face": "looks/art/shutiao-arcane/face.webp"}, {"id": "shutiao-spider", "pet": "shutiao", "style": "漫画网点", "about": "错位的颜色，像从漫画里跳出来。", "face": "looks/art/shutiao-spider/face.webp"}, {"id": "shutiao-xianxia", "pet": "shutiao", "style": "仙侠", "about": "云海，银纹长袍，修行中。", "face": "looks/art/shutiao-xianxia/face.webp"}, {"id": "shutiao-myth", "pet": "shutiao", "style": "国风神话", "about": "金光和红绸。", "face": "looks/art/shutiao-myth/face.webp"}, {"id": "shutiao-dark", "pet": "shutiao", "style": "暗黑史诗", "about": "厚重的排线和斗篷。", "face": "looks/art/shutiao-dark/face.webp"}, {"id": "shutiao-jojo", "pet": "shutiao", "style": "夸张漫画", "about": "姿势不能输。", "face": "looks/art/shutiao-jojo/face.webp"}, {"id": "xiaobudian-pixar", "pet": "xiaobudian", "style": "立体动画", "about": "软软的三维毛发，会说话的大眼睛。", "face": "looks/art/xiaobudian-pixar/face.webp"}, {"id": "xiaobudian-cartoon", "pet": "xiaobudian", "style": "圆润卡通", "about": "贴纸一样圆，最清爽的一套。", "face": "looks/art/xiaobudian-cartoon/face.webp"}, {"id": "xiaobudian-ghibli", "pet": "xiaobudian", "style": "手绘田园", "about": "柔软的线，草地一样的颜色。", "face": "looks/art/xiaobudian-ghibli/face.webp"}, {"id": "xiaobudian-shinkai", "pet": "xiaobudian", "style": "蓝天光影", "about": "夕阳从侧面照过来，每根毛都在发光。", "face": "looks/art/xiaobudian-shinkai/face.webp"}, {"id": "xiaobudian-photo", "pet": "xiaobudian", "style": "写真", "about": "最像它本人的一张。", "face": "looks/art/xiaobudian-photo/face.webp"}, {"id": "xiaobudian-ink", "pet": "xiaobudian", "style": "水墨", "about": "毛笔几笔，墨点几滴。", "face": "looks/art/xiaobudian-ink/face.webp"}, {"id": "xiaobudian-disney", "pet": "xiaobudian", "style": "童话", "about": "走到哪里都像在唱歌。", "face": "looks/art/xiaobudian-disney/face.webp"}, {"id": "xiaobudian-kyoani", "pet": "xiaobudian", "style": "清新校园", "about": "宝石一样的眼睛，柔到会化开的光。", "face": "looks/art/xiaobudian-kyoani/face.webp"}, {"id": "xiaobudian-retro", "pet": "xiaobudian", "style": "复古动画", "about": "粗墨线，旧胶片颗粒。", "face": "looks/art/xiaobudian-retro/face.webp"}, {"id": "xiaobudian-slayer", "pet": "xiaobudian", "style": "热血剑士", "about": "毛笔一样的黑线，穿着羽织出战。", "face": "looks/art/xiaobudian-slayer/face.webp"}, {"id": "xiaobudian-voxel", "pet": "xiaobudian", "style": "方块", "about": "一块一块搭出来的小狗。", "face": "looks/art/xiaobudian-voxel/face.webp"}, {"id": "xiaobudian-arcane", "pet": "xiaobudian", "style": "油画", "about": "看得见笔触的三维油画。", "face": "looks/art/xiaobudian-arcane/face.webp"}, {"id": "xiaobudian-spider", "pet": "xiaobudian", "style": "漫画网点", "about": "错位的颜色，像从漫画里跳出来。", "face": "looks/art/xiaobudian-spider/face.webp"}, {"id": "xiaobudian-xianxia", "pet": "xiaobudian", "style": "仙侠", "about": "云海，银纹长袍，修行中。", "face": "looks/art/xiaobudian-xianxia/face.webp"}, {"id": "xiaobudian-myth", "pet": "xiaobudian", "style": "国风神话", "about": "金光和红绸。", "face": "looks/art/xiaobudian-myth/face.webp"}, {"id": "xiaobudian-dark", "pet": "xiaobudian", "style": "暗黑史诗", "about": "厚重的排线和斗篷。", "face": "looks/art/xiaobudian-dark/face.webp"}, {"id": "xiaobudian-jojo", "pet": "xiaobudian", "style": "夸张漫画", "about": "姿势不能输。", "face": "looks/art/xiaobudian-jojo/face.webp"}, {"id": "fries-classic", "pet": "fries", "style": "经典红盒", "about": "刚出锅的一盒，两根最长的当手。", "face": "looks/art/fries-classic/face.webp", "src": "looks/fries.js"}], "groups": [{"id": "shutiao", "name": "薯条"}, {"id": "xiaobudian", "name": "小不点"}, {"id": "fries", "name": "薯条君"}], "clips": [{"name": "雨天", "text": "下雨也很好，雨声是免费的音乐。", "src": "clip/umbrella.mp4", "poster": "clip/umbrella.webp"}, {"name": "草地", "text": "风来了！耳朵先知道。", "src": "clip/meadow.mp4", "poster": "clip/meadow.webp"}, {"name": "厨房", "text": "让我闻一下，就一下。", "src": "clip/kitchen.mp4", "poster": "clip/kitchen.webp"}, {"name": "洗澡", "text": "泡泡可以留下，水请拿走。", "src": "clip/bath.mp4", "poster": "clip/bath.webp"}, {"name": "露营", "text": "盯着火看十分钟，什么烦恼都烤焦了。", "src": "clip/camp.mp4", "poster": "clip/camp.webp"}, {"name": "海边", "text": "海浪在说：再玩一会儿。", "src": "clip/beach.mp4", "poster": "clip/beach.webp"}, {"name": "玩水", "text": "水之呼吸，憋气三秒。", "src": "clip/water.mp4", "poster": "clip/water.webp"}, {"name": "荷塘", "text": "起飞！别忘了我的饭。", "src": "clip/lotus.mp4", "poster": "clip/lotus.webp"}, {"name": "城堡", "text": "许了个愿：明天也有鸡胸肉。", "src": "clip/castle.mp4", "poster": "clip/castle.webp"}, {"name": "小巷", "text": "这条街下雨的时候最帅，我也是。", "src": "clip/alley.mp4", "poster": "clip/alley.webp"}, {"name": "山水", "text": "船慢慢走，我慢慢吃。", "src": "clip/ink2.mp4", "poster": "clip/ink2.webp"}, {"name": "下雪", "text": "下雪啦下雪啦下雪啦！", "src": "clip/snow.mp4", "poster": "clip/snow.webp"}, {"name": "写真", "text": "喘口气，马上再跑一圈。", "src": "clip/photo-grass.mp4", "poster": "clip/photo-grass.webp"}, {"name": "沙发", "text": "你在看我吗？我也在看你。", "src": "clip/photo-sofa.mp4", "poster": "clip/photo-sofa.webp"}, {"name": "一起", "text": "瀑布一直说话，我们一直听。", "src": "clip/duo-ink.mp4", "poster": "clip/duo-ink.webp"}, {"name": "新年", "text": "砰！啪！哇——", "src": "clip/d-ny.mp4", "poster": "clip/d-ny.webp"}]};</script>
+<script src="lib/kit.js?v=1798114169"></script>
+<script src="lib/keyboard.js?v=1798114169"></script>
+<script src="lib/puppet.js?v=1798114169"></script>
+<script src="lib/looks.js?v=1798114169"></script>
+<script src="lib/skins.js?v=1798114169"></script>
+<script src="lib/pet.js?v=1798114169"></script>
+<script src="site.js?v=1798114169"></script>
+</body>
+</html>
